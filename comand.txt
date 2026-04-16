@@ -1,0 +1,2 @@
+Requires: pip install PyOpenGL PyOpenGL_accelerate glfw numpy
+Run: python last_stand.py
